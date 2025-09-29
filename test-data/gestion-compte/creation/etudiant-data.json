@@ -1,0 +1,36 @@
+[
+  {
+    "email": "salah.ouartani@gmail.com",
+    "motDePasse": "Ouartani--18",
+    "confirmationMotDePasse": "Ouartani--18",
+    "civilite": "Mr",
+    "nom": "Ouartani",
+    "prenom": "Salah",
+    "paysResidence": "-France",
+    "paysNationalite": [ "Tunisie", "France", "Algérie" ],
+    "codePostal": "75005",
+    "ville": "Paris",
+    "telephone": "0033612345678",
+    "profession": "etudiant",
+    "domaineEtude": "Mathématiques",
+    "niveauEtude": "Licence 3",
+    "consentementTraitementDonnees": true
+  },
+  {
+    "email": "manel.sakli@gmail.com",
+    "motDePasse": "Sakli-Manel1",
+    "confirmationMotDePasse": "Sakli-Manel1",
+    "civilite": "Mme",
+    "nom": "Sakli",
+    "prenom": "Manel",
+    "paysResidence": "-France",
+    "paysNationalite": [ "Maroc" ],
+    "codePostal": "38000",
+    "ville": "Paris",
+    "telephone": "0033687654321",
+    "profession": "etudiant",
+    "domaineEtude": "Sciences économiques et politiques",
+    "niveauEtude": "Master 2",
+    "consentementTraitementDonnees": false
+  }
+]
