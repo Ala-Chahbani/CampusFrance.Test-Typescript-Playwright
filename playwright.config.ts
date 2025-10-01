@@ -37,40 +37,48 @@ export default defineConfig({
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
+      testDir: 'tests/desktop',
     },
 
     {
       name: 'firefox',
       use: { ...devices['Desktop Firefox'] },
+      testDir: 'tests/desktop',
     },
 
     {
       name: 'webkit',
       use: { ...devices['Desktop Safari'] },
+      testDir: 'tests/desktop',
     },
 
     /* Test against mobile viewports. */
     {
       name: 'Mobile Chrome',
       use: { ...devices['Pixel 5'] },
+      testDir: 'tests/mobile',
     },
     {
       name: 'Mobile Safari',
       use: { ...devices['iPhone 12'] },
+      testDir: 'tests/mobile',
     },
     {
       name: 'Galaxy A41',
       use: { ...devices['Galaxy A55']},
+      testDir: 'tests/mobile',
     },
 
     /* Test against branded browsers. */
     {
       name: 'Microsoft Edge',
       use: { ...devices['Desktop Edge'], channel: 'msedge' },
+      testDir: 'tests/desktop',
     },
     {
       name: 'Google Chrome',
       use: { ...devices['Desktop Chrome'], channel: 'chrome' },
+      testDir: 'tests/desktop',
     },
   ],
 
